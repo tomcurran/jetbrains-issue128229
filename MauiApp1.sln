@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiApp1", "MauiApp1\MauiApp1.csproj", "{363436EE-B11D-4981-89C5-6318FB2CE0ED}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary1", "ClassLibrary1\ClassLibrary1.csproj", "{EF65BF3B-F924-4287-9689-F68AB709FFF1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{363436EE-B11D-4981-89C5-6318FB2CE0ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{363436EE-B11D-4981-89C5-6318FB2CE0ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{363436EE-B11D-4981-89C5-6318FB2CE0ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF65BF3B-F924-4287-9689-F68AB709FFF1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF65BF3B-F924-4287-9689-F68AB709FFF1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF65BF3B-F924-4287-9689-F68AB709FFF1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF65BF3B-F924-4287-9689-F68AB709FFF1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
